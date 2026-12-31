@@ -12,6 +12,8 @@ CertForge is a Windows desktop tool that generates personalized certificates in 
 - PowerPoint and optional PDF output
 - Simple graphical interface
 
+![Image description](images/application.png)
+
 ## Requirements
 
 - Windows
