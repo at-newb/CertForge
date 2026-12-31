@@ -1,7 +1,8 @@
 # CertForge
 <hr>
 
-![Image description](icon.png)
+<img src="icon.png" width="50%">
+
 
 CertForge is a Windows desktop tool that generates personalized certificates in bulk using Excel data and PowerPoint templates.
 
@@ -15,7 +16,7 @@ CertForge is a Windows desktop tool that generates personalized certificates in 
 - PowerPoint and optional PDF output
 - Simple graphical interface
 
-![Image description](application.png)
+<img src="application.png">
 
 ## Requirements
 
